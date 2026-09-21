@@ -1,0 +1,19 @@
+<Solution>
+  <Project Path="../CarteAlien/CarteAlien.csproj" Id="d152e8e7-3a31-41de-940f-b939b1c78b62" />
+  <Project Path="../CarteMission/CarteMission.csproj" Id="4c6db44a-ea08-4b0a-990d-c7f9961b0163" />
+  <Project Path="../CartePlanet/CartePlanet.csproj" Id="eb4a7418-36d4-471d-902d-aa586c01a5a5" />
+  <Project Path="../login/login.csproj" Id="d3e93cae-d0c0-4ab8-925a-4747f5629257" />
+  <Project Path="../PageAlien/PageAlien.csproj" Id="3657300f-f8da-45f8-9e42-e04b2b8a4fd9" />
+  <Project Path="../PageJournal/PageJournal.csproj" Id="da1d182f-2576-41e9-9770-a7259851db59" />
+  <Project Path="../PagePlanet/PagePlanet.csproj" Id="6254a268-c533-435b-979c-0d403efc5e42" />
+  <Project Path="../PageStatistique/PageStatistique.csproj" Id="e9acd288-bfb8-4003-afe1-89c1e1d680c4" />
+  <Project Path="../PageTableauBord/PageTableauBord.csproj" Id="6bf47988-8a10-4dad-89fd-6e8c48b3d2e0" />
+  <Project Path="../PandoraData/PandoraData.csproj" Id="86c5b2f7-24f1-4237-8650-f73db069c740" />
+  <Project Path="../ucoNewCapture/ucoNewCapture.csproj" Id="b61a2ae4-7a1f-4a70-9b37-1df645bc646c" />
+  <Project Path="../ucoNewContact/ucoNewContact.csproj" Id="b9109457-d737-41ea-99ad-f8077512e791" />
+  <Project Path="../ucoNewDepence/ucoNewDepence.csproj" Id="a0cc7886-200e-48be-b2fe-c8ea681736c5" />
+  <Project Path="../ucoNewEvent/ucoNewEvent.csproj" Id="a026d732-1bbd-4509-89a7-b341504bd098" />
+  <Project Path="../VisualMission/VisualMission.csproj" Id="f7a40376-3a18-44c1-9506-b01bc208b4d4" />
+  <Project Path="../Volet2_create_mission/Volet2_create_mission.csproj" Id="03fa074e-411d-4c77-a22b-0ee6fc085173" />
+  <Project Path="Volet1.csproj" Id="0d5f511d-741b-4dfb-81e1-0ca59740cb90" />
+</Solution>

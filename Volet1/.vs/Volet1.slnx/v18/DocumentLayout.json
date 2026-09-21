@@ -1,0 +1,87 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Alexis\\Downloads\\fichier ranger ayoub\\FichierRange001206_04062026\\FichierRange001206_04062026\\FichierRange\\Volet1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0D5F511D-741B-4DFB-81E1-0CA59740CB90}|Volet1.csproj|c:\\users\\alexis\\downloads\\fichier ranger ayoub\\fichierrange001206_04062026\\fichierrange001206_04062026\\fichierrange\\volet1\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D5F511D-741B-4DFB-81E1-0CA59740CB90}|Volet1.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D5F511D-741B-4DFB-81E1-0CA59740CB90}|Volet1.csproj|c:\\users\\alexis\\downloads\\fichier ranger ayoub\\fichierrange001206_04062026\\fichierrange001206_04062026\\fichierrange\\volet1\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{0D5F511D-741B-4DFB-81E1-0CA59740CB90}|Volet1.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9ACD288-BFB8-4003-AFE1-89C1E1D680C4}|..\\PageStatistique\\PageStatistique.csproj|c:\\users\\alexis\\downloads\\fichier ranger ayoub\\fichierrange001206_04062026\\fichierrange001206_04062026\\fichierrange\\pagestatistique\\usercontrol1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9ACD288-BFB8-4003-AFE1-89C1E1D680C4}|..\\PageStatistique\\PageStatistique.csproj|c:\\users\\alexis\\downloads\\fichier ranger ayoub\\fichierrange001206_04062026\\fichierrange001206_04062026\\fichierrange\\pagestatistique\\usercontrol1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\Alexis\\Downloads\\fichier ranger ayoub\\FichierRange001206_04062026\\FichierRange001206_04062026\\FichierRange\\Volet1\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\Users\\Alexis\\Downloads\\fichier ranger ayoub\\FichierRange001206_04062026\\FichierRange001206_04062026\\FichierRange\\Volet1\\Form1.cs",
+              "RelativeToolTip": "Form1.cs",
+              "ViewState": "AgIAAKMAAAAAAAAAAAAhwKIAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T14:01:47.564Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Alexis\\Downloads\\fichier ranger ayoub\\FichierRange001206_04062026\\FichierRange001206_04062026\\FichierRange\\Volet1\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\Users\\Alexis\\Downloads\\fichier ranger ayoub\\FichierRange001206_04062026\\FichierRange001206_04062026\\FichierRange\\Volet1\\Form1.cs [Design]",
+              "RelativeToolTip": "Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T14:01:45.752Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UserControl1.cs",
+              "DocumentMoniker": "C:\\Users\\Alexis\\Downloads\\fichier ranger ayoub\\FichierRange001206_04062026\\FichierRange001206_04062026\\FichierRange\\PageStatistique\\UserControl1.cs",
+              "RelativeDocumentMoniker": "..\\PageStatistique\\UserControl1.cs",
+              "ToolTip": "C:\\Users\\Alexis\\Downloads\\fichier ranger ayoub\\FichierRange001206_04062026\\FichierRange001206_04062026\\FichierRange\\PageStatistique\\UserControl1.cs",
+              "RelativeToolTip": "..\\PageStatistique\\UserControl1.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAuwC8AAADoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T13:36:10.872Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UserControl1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Alexis\\Downloads\\fichier ranger ayoub\\FichierRange001206_04062026\\FichierRange001206_04062026\\FichierRange\\PageStatistique\\UserControl1.cs",
+              "RelativeDocumentMoniker": "..\\PageStatistique\\UserControl1.cs",
+              "ToolTip": "C:\\Users\\Alexis\\Downloads\\fichier ranger ayoub\\FichierRange001206_04062026\\FichierRange001206_04062026\\FichierRange\\PageStatistique\\UserControl1.cs [Design]",
+              "RelativeToolTip": "..\\PageStatistique\\UserControl1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T13:36:07.879Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

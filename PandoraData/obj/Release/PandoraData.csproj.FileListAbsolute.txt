@@ -1,0 +1,9 @@
+C:\Users\Alexis\source\repos\PandoraData\bin\Release\PandoraData.dll
+C:\Users\Alexis\source\repos\PandoraData\bin\Release\PandoraData.pdb
+C:\Users\Alexis\source\repos\PandoraData\bin\Release\System.Data.SQLite.dll
+C:\Users\Alexis\source\repos\PandoraData\bin\Release\System.Data.SQLite.xml
+C:\Users\Alexis\source\repos\PandoraData\obj\Release\PandoraData.csproj.AssemblyReference.cache
+C:\Users\Alexis\source\repos\PandoraData\obj\Release\PandoraData.csproj.CoreCompileInputs.cache
+C:\Users\Alexis\source\repos\PandoraData\obj\Release\PandoraD.56A3F984.Up2Date
+C:\Users\Alexis\source\repos\PandoraData\obj\Release\PandoraData.dll
+C:\Users\Alexis\source\repos\PandoraData\obj\Release\PandoraData.pdb

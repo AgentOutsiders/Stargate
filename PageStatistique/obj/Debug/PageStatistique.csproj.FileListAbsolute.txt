@@ -1,0 +1,78 @@
+C:\Users\Alexis\source\repos\PageStatistique\obj\Debug\PageStatistique.csproj.AssemblyReference.cache
+C:\Users\Alexis\source\repos\PageStatistique\obj\Debug\PageStatistique.ucoPageStatistique.resources
+C:\Users\Alexis\source\repos\PageStatistique\obj\Debug\PageStatistique.csproj.GenerateResource.cache
+C:\Users\Alexis\source\repos\PageStatistique\obj\Debug\PageStatistique.csproj.CoreCompileInputs.cache
+C:\Users\Alexis\source\repos\PageStatistique\bin\Debug\PageStatistique.dll
+C:\Users\Alexis\source\repos\PageStatistique\bin\Debug\PageStatistique.pdb
+C:\Users\Alexis\source\repos\PageStatistique\bin\Debug\PandoraData.dll
+C:\Users\Alexis\source\repos\PageStatistique\bin\Debug\System.Data.SQLite.dll
+C:\Users\Alexis\source\repos\PageStatistique\bin\Debug\PandoraData.pdb
+C:\Users\Alexis\source\repos\PageStatistique\bin\Debug\System.Data.SQLite.xml
+C:\Users\Alexis\source\repos\PageStatistique\obj\Debug\PageStat.8D67C83E.Up2Date
+C:\Users\Alexis\source\repos\PageStatistique\obj\Debug\PageStatistique.dll
+C:\Users\Alexis\source\repos\PageStatistique\obj\Debug\PageStatistique.pdb
+C:\Users\admin\Downloads\repos\repos\PageStatistique\bin\Debug\PageStatistique.dll
+C:\Users\admin\Downloads\repos\repos\PageStatistique\bin\Debug\PageStatistique.pdb
+C:\Users\admin\Downloads\repos\repos\PageStatistique\bin\Debug\PandoraData.dll
+C:\Users\admin\Downloads\repos\repos\PageStatistique\bin\Debug\System.Data.SQLite.dll
+C:\Users\admin\Downloads\repos\repos\PageStatistique\bin\Debug\PandoraData.pdb
+C:\Users\admin\Downloads\repos\repos\PageStatistique\bin\Debug\System.Data.SQLite.xml
+C:\Users\admin\Downloads\repos\repos\PageStatistique\obj\Debug\PageStatistique.csproj.AssemblyReference.cache
+C:\Users\admin\Downloads\repos\repos\PageStatistique\obj\Debug\PageStatistique.ucoPageStatistique.resources
+C:\Users\admin\Downloads\repos\repos\PageStatistique\obj\Debug\PageStatistique.csproj.GenerateResource.cache
+C:\Users\admin\Downloads\repos\repos\PageStatistique\obj\Debug\PageStatistique.csproj.CoreCompileInputs.cache
+C:\Users\admin\Downloads\repos\repos\PageStatistique\obj\Debug\PageStat.8D67C83E.Up2Date
+C:\Users\admin\Downloads\repos\repos\PageStatistique\obj\Debug\PageStatistique.dll
+C:\Users\admin\Downloads\repos\repos\PageStatistique\obj\Debug\PageStatistique.pdb
+C:\Users\alexi\Downloads\FichierRange\PageStatistique\bin\Debug\PageStatistique.dll
+C:\Users\alexi\Downloads\FichierRange\PageStatistique\bin\Debug\PageStatistique.pdb
+C:\Users\alexi\Downloads\FichierRange\PageStatistique\bin\Debug\PandoraData.dll
+C:\Users\alexi\Downloads\FichierRange\PageStatistique\bin\Debug\System.Data.SQLite.dll
+C:\Users\alexi\Downloads\FichierRange\PageStatistique\bin\Debug\PandoraData.pdb
+C:\Users\alexi\Downloads\FichierRange\PageStatistique\bin\Debug\System.Data.SQLite.xml
+C:\Users\alexi\Downloads\FichierRange\PageStatistique\obj\Debug\PageStatistique.csproj.AssemblyReference.cache
+C:\Users\alexi\Downloads\FichierRange\PageStatistique\obj\Debug\PageStatistique.ucoPageStatistique.resources
+C:\Users\alexi\Downloads\FichierRange\PageStatistique\obj\Debug\PageStatistique.csproj.GenerateResource.cache
+C:\Users\alexi\Downloads\FichierRange\PageStatistique\obj\Debug\PageStatistique.csproj.CoreCompileInputs.cache
+C:\Users\alexi\Downloads\FichierRange\PageStatistique\obj\Debug\PageStat.8D67C83E.Up2Date
+C:\Users\alexi\Downloads\FichierRange\PageStatistique\obj\Debug\PageStatistique.dll
+C:\Users\alexi\Downloads\FichierRange\PageStatistique\obj\Debug\PageStatistique.pdb
+C:\Users\admin\Downloads\FichierRange\FichierRange\PageStatistique\bin\Debug\PageStatistique.dll
+C:\Users\admin\Downloads\FichierRange\FichierRange\PageStatistique\bin\Debug\PageStatistique.pdb
+C:\Users\admin\Downloads\FichierRange\FichierRange\PageStatistique\bin\Debug\PandoraData.dll
+C:\Users\admin\Downloads\FichierRange\FichierRange\PageStatistique\bin\Debug\System.Data.SQLite.dll
+C:\Users\admin\Downloads\FichierRange\FichierRange\PageStatistique\bin\Debug\PandoraData.pdb
+C:\Users\admin\Downloads\FichierRange\FichierRange\PageStatistique\bin\Debug\System.Data.SQLite.xml
+C:\Users\admin\Downloads\FichierRange\FichierRange\PageStatistique\obj\Debug\PageStatistique.csproj.AssemblyReference.cache
+C:\Users\admin\Downloads\FichierRange\FichierRange\PageStatistique\obj\Debug\PageStatistique.ucoPageStatistique.resources
+C:\Users\admin\Downloads\FichierRange\FichierRange\PageStatistique\obj\Debug\PageStatistique.csproj.GenerateResource.cache
+C:\Users\admin\Downloads\FichierRange\FichierRange\PageStatistique\obj\Debug\PageStatistique.csproj.CoreCompileInputs.cache
+C:\Users\admin\Downloads\FichierRange\FichierRange\PageStatistique\obj\Debug\PageStat.8D67C83E.Up2Date
+C:\Users\admin\Downloads\FichierRange\FichierRange\PageStatistique\obj\Debug\PageStatistique.dll
+C:\Users\admin\Downloads\FichierRange\FichierRange\PageStatistique\obj\Debug\PageStatistique.pdb
+C:\Users\Alexis\Downloads\FichierRange\FichierRange\PageStatistique\bin\Debug\PageStatistique.dll
+C:\Users\Alexis\Downloads\FichierRange\FichierRange\PageStatistique\bin\Debug\PageStatistique.pdb
+C:\Users\Alexis\Downloads\FichierRange\FichierRange\PageStatistique\bin\Debug\PandoraData.dll
+C:\Users\Alexis\Downloads\FichierRange\FichierRange\PageStatistique\bin\Debug\System.Data.SQLite.dll
+C:\Users\Alexis\Downloads\FichierRange\FichierRange\PageStatistique\bin\Debug\PandoraData.pdb
+C:\Users\Alexis\Downloads\FichierRange\FichierRange\PageStatistique\bin\Debug\System.Data.SQLite.xml
+C:\Users\Alexis\Downloads\FichierRange\FichierRange\PageStatistique\obj\Debug\PageStatistique.csproj.AssemblyReference.cache
+C:\Users\Alexis\Downloads\FichierRange\FichierRange\PageStatistique\obj\Debug\PageStatistique.ucoPageStatistique.resources
+C:\Users\Alexis\Downloads\FichierRange\FichierRange\PageStatistique\obj\Debug\PageStatistique.csproj.GenerateResource.cache
+C:\Users\Alexis\Downloads\FichierRange\FichierRange\PageStatistique\obj\Debug\PageStatistique.csproj.CoreCompileInputs.cache
+C:\Users\Alexis\Downloads\FichierRange\FichierRange\PageStatistique\obj\Debug\PageStat.8D67C83E.Up2Date
+C:\Users\Alexis\Downloads\FichierRange\FichierRange\PageStatistique\obj\Debug\PageStatistique.dll
+C:\Users\Alexis\Downloads\FichierRange\FichierRange\PageStatistique\obj\Debug\PageStatistique.pdb
+C:\Users\Alexis\Downloads\fichier ranger ayoub\FichierRange001206_04062026\FichierRange001206_04062026\FichierRange\PageStatistique\bin\Debug\PageStatistique.dll
+C:\Users\Alexis\Downloads\fichier ranger ayoub\FichierRange001206_04062026\FichierRange001206_04062026\FichierRange\PageStatistique\bin\Debug\PageStatistique.pdb
+C:\Users\Alexis\Downloads\fichier ranger ayoub\FichierRange001206_04062026\FichierRange001206_04062026\FichierRange\PageStatistique\bin\Debug\PandoraData.dll
+C:\Users\Alexis\Downloads\fichier ranger ayoub\FichierRange001206_04062026\FichierRange001206_04062026\FichierRange\PageStatistique\bin\Debug\System.Data.SQLite.dll
+C:\Users\Alexis\Downloads\fichier ranger ayoub\FichierRange001206_04062026\FichierRange001206_04062026\FichierRange\PageStatistique\bin\Debug\PandoraData.pdb
+C:\Users\Alexis\Downloads\fichier ranger ayoub\FichierRange001206_04062026\FichierRange001206_04062026\FichierRange\PageStatistique\bin\Debug\System.Data.SQLite.xml
+C:\Users\Alexis\Downloads\fichier ranger ayoub\FichierRange001206_04062026\FichierRange001206_04062026\FichierRange\PageStatistique\obj\Debug\PageStatistique.csproj.AssemblyReference.cache
+C:\Users\Alexis\Downloads\fichier ranger ayoub\FichierRange001206_04062026\FichierRange001206_04062026\FichierRange\PageStatistique\obj\Debug\PageStatistique.ucoPageStatistique.resources
+C:\Users\Alexis\Downloads\fichier ranger ayoub\FichierRange001206_04062026\FichierRange001206_04062026\FichierRange\PageStatistique\obj\Debug\PageStatistique.csproj.GenerateResource.cache
+C:\Users\Alexis\Downloads\fichier ranger ayoub\FichierRange001206_04062026\FichierRange001206_04062026\FichierRange\PageStatistique\obj\Debug\PageStatistique.csproj.CoreCompileInputs.cache
+C:\Users\Alexis\Downloads\fichier ranger ayoub\FichierRange001206_04062026\FichierRange001206_04062026\FichierRange\PageStatistique\obj\Debug\PageStat.8D67C83E.Up2Date
+C:\Users\Alexis\Downloads\fichier ranger ayoub\FichierRange001206_04062026\FichierRange001206_04062026\FichierRange\PageStatistique\obj\Debug\PageStatistique.dll
+C:\Users\Alexis\Downloads\fichier ranger ayoub\FichierRange001206_04062026\FichierRange001206_04062026\FichierRange\PageStatistique\obj\Debug\PageStatistique.pdb
